@@ -1,4 +1,4 @@
-WordPress Plugin Boilerplate lets you start development on your WordPress plugin without starting completly from scratch giving you a head start with the structure and code already in place for you to apply your code in the appropriate areas.
+WordPress Plugin Boilerplate lets you start development on your WordPress plugin without starting completely from scratch giving you a head start with the structure and code already in place for you to apply your code in the appropriate areas.
 
 <table>
 <tr>
